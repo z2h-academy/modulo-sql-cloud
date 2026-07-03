@@ -12,7 +12,7 @@ Aprender SQL transferible a cualquier cloud data platform (Snowflake, BigQuery, 
 
 ### Enfoque business-first
 
-Cada nivel se define por el **tipo de pregunta de negocio que puedes responder**, no por la sintaxis SQL que memorizas. El SQL es la herramienta; el objetivo es resolver problemas reales que directivos, gerentes y equipos de analytics piden a diario.
+Cada nivel se define por el **tipo de pregunta de negocio que puedes responder**, no por la sintaxis SQL que memorizas. SQL es la herramienta; el objetivo es resolver problemas reales que directivos, gerentes y equipos de analytics piden a diario.
 
 Progresión natural de la complejidad:
 
